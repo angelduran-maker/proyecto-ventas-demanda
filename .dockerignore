@@ -1,0 +1,6 @@
+.git
+__pycache__
+*.pyc
+salida/
+docs/
+tests/

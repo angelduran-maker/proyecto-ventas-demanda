@@ -11,3 +11,8 @@ aplica 5 transformaciones y deja 308 registros limpios.
 Streamlit con 6 KPIs, 6 graficas de 5 tipos, 3 filtros (sucursal, categoria y fechas),
 descarga de reporte CSV y Excel, y una pestana para predecir la demanda con el modelo entrenado.
 Ejecucion: streamlit run src/app.py
+
+## Docker
+
+docker compose up -d --build levanta 3 servicios (procesador, app, balanceador) en http://localhost:8080.
+Escalado: docker compose up -d --scale app=2. Recuperacion: restart unless-stopped.

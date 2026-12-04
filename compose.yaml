@@ -1,0 +1,50 @@
+services:
+  # 1) Prepara los datos: limpia el CSV y entrena los modelos. Corre una vez y termina.
+  procesador:
+    build: .
+    image: ventas-demanda:1.0
+    command: ["python", "-m", "src.pipeline"]
+    environment:
+      SALIDA_DIR: /app/salida
+    volumes:
+      - datos:/app/salida
+    networks:
+      - red_ventas
+
+  # 2) Dashboard Streamlit. Se puede escalar con --scale app=2
+  app:
+    image: ventas-demanda:1.0
+    depends_on:
+      procesador:
+        condition: service_completed_successfully
+    environment:
+      SALIDA_DIR: /app/salida
+    volumes:
+      - datos:/app/salida
+    networks:
+      - red_ventas
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  # 3) Balanceador de carga: unico punto de entrada en http://localhost:8080
+  balanceador:
+    image: nginx:alpine
+    depends_on:
+      - app
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      - red_ventas
+    restart: unless-stopped
+
+networks:
+  red_ventas:
+
+volumes:
+  datos:
