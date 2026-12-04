@@ -16,3 +16,7 @@ Ejecucion: streamlit run src/app.py
 
 docker compose up -d --build levanta 3 servicios (procesador, app, balanceador) en http://localhost:8080.
 Escalado: docker compose up -d --scale app=2. Recuperacion: restart unless-stopped.
+## Modelo
+
+Regresion para predecir la demanda (cantidad). Se comparan Regresion lineal, Random Forest y Gradient Boosting
+con MAE, RMSE y R2 y se guarda automaticamente el de menor RMSE en salida/modelo_demanda.joblib.
