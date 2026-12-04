@@ -1,0 +1,359 @@
+id_venta,fecha,sucursal,categoria,producto,canal,cantidad,precio_unitario,descuento
+1223,2025-10-15,Centro,Tecnologia,Calculadora,En linea,6,428.37,0.0
+1042,14/10/2025,Centro,Escritura,Pluma,En linea,29,15.07,0.1
+1261,2025-10-22,Sur,Arte,Acuarelas,En linea,3,124.82,0.0
+1301,2025-04-21, CENTRO,Arte,Block de dibujo,Tienda,5,64.8,0.15
+1056,2025-02-23,Sur,Escritura,Cuaderno,En linea,,39.57,0.05
+1296,2025-12-11,Poniente,Mochilas,Lonchera,Telefono,4,183.47,1.5
+1015,2025-03-07,Norte,Mochilas,Mochila escolar,En linea,5,$433.55,0.0
+1057,2025-08-14,Poniente,Mochilas,Mochila escolar,En linea,13,$452.74,0.05
+1247,2025-12-31,Norte,Arte,Acuarelas,Tienda,7,129.07,0.1
+1124,2025-03-06, CENTRO,Mochilas,Mochila escolar,En linea,11,448.17,0.1
+1082,2025-12-23,Norte,Mochilas,Mochila escolar,Tienda,,427.6,0.0
+1256,14/12/2025,Norte,Escritura,Cuaderno,Telefono,8,37.4,0.0
+1209,11/09/2025,Centro,Escritura,Cuaderno,Telefono,15,38.35,0.0
+1275,17/08/2025,Poniente,Tecnologia,USB 64GB,En linea,8,216.93,0.15
+1119,2025-05-13,Centro,Mochilas,Mochila escolar,En linea,2,$477.84,0.15
+1126,2025-05-04,Poniente,Tecnologia,USB 64GB,En linea,4,213.2,0.0
+1202,2025-10-22,Norte,Mochilas,Mochila escolar,En linea,5,438.54,0.0
+1163,2025-12-06,Norte,Arte,Block de dibujo,En linea,5,68.61,0.0
+1139,2025-03-21,Centro,Escritura,Pluma,telefono,14,15.4,0.2
+1234,2025-07-09,Centro,Arte,Acuarelas,Telefono,2,120.46,0.0
+1140,2025-06-10, SUR,Mochilas,Lonchera,En linea,5,192.83,0.2
+1234,2025-07-09,Centro,Arte,Acuarelas,Telefono,2,120.46,0.0
+1242,2025-11-24,Poniente,Escritura,Lapiz,EN LINEA,20,7.93,0.2
+1033,2025-06-06,Sur,Tecnologia,USB 64GB,Telefono,0,218.09,0.0
+1336,2025-11-29,Centro,Escritura,Cuaderno,En linea,33,$37.98,0.1
+1219,2025-03-16,Centro,Tecnologia,Calculadora,En linea,4,$397.93,0.05
+1147,2025-12-08, NORTE,Mochilas,Mochila escolar,Tienda,4,473.99,0.0
+1323,2025-04-12,Poniente,Tecnologia,USB 64GB,En linea,1,213.61,0.0
+1025,2025-12-05,Sur,Tecnologia,USB 64GB,En linea,2,$232.00,0.0
+1073,2025-09-05,norte ,Escritura,Pluma,En linea,26,15.82,0.15
+1266,2025-05-08, CENTRO,Escritura,Lapiz,Telefono,19,7.67,0.05
+1009,2025-10-09,Norte,Tecnologia,USB 64GB,Telefono,1,223.33,0.0
+1102,2025-05-27,Centro,Tecnologia,USB 64GB,Tienda,5,213.58,0.0
+1148,2025-12-10,Norte,Tecnologia,USB 64GB,En linea,3,,0.1
+1113,2025-09-12,Norte,Mochilas,Mochila escolar,Tienda,4,432.87,0.0
+1039,07/08/2025,Poniente,Tecnologia,USB 64GB,Telefono,2,226.57,0.0
+1022,2025-09-26,Norte,Tecnologia,Calculadora,Tienda,3,,0.2
+1050,2025-09-02,Poniente,Arte,Block de dibujo,Tienda,8,67.65,0.15
+1094,2025-01-13,Sur,Arte,Acuarelas,En linea,9,115.47,0.0
+1090,2025-09-14,Sur,Escritura,Lapiz,telefono,13,8.37,0.1
+1181,15/10/2025,Poniente,Tecnologia,Calculadora,Tienda,3,427.7,0.0
+1030,2025-07-13,Centro,Escritura,Cuaderno,Telefono,10,40.13,0.15
+1304,2025-07-22,Norte,Tecnologia,Calculadora,en linea,2,386.08,0.0
+1108,2025-11-03,Poniente,Escritura,Pluma,Telefono,9,14.35,0.0
+1157,2025-08-31,poniente ,Arte,Block de dibujo,Tienda,7,62.17,0.0
+1231,2025-03-24, PONIENTE,Escritura,Cuaderno,En linea,20,40.69,0.2
+1055,2025-02-26,Centro,Mochilas,Lonchera,Telefono,2,$178.42,0.1
+1005,2025-10-21,Poniente,Escritura,Pluma,Telefono,14,15.63,0.1
+1045,2025-04-09,Sur,Arte,Block de dibujo,Tienda,1,$66.72,0.0
+1225,2025-05-28,Centro,Mochilas,Lonchera,Telefono,4,175.24,0.1
+1278,2025-01-13,Sur,Arte,Block de dibujo,Tienda,5,64.94,0.15
+1287,2025-10-15,Norte,Tecnologia,Calculadora,Tienda,4,422.6,0.2
+1208,2025-08-19,Poniente,Arte,Block de dibujo,Tienda,13,62.62,0.1
+1078,2025-12-13, SUR,Arte,Block de dibujo,Tienda,3,69.38,0.15
+1331,2025-12-07,Sur,Escritura,Cuaderno,En linea,10,40.16,0.15
+1220,2025-12-24,Poniente,Tecnologia,Calculadora,Telefono,-3,420.95,0.0
+1003,2025-05-14,Norte,Arte,Acuarelas,Telefono,2,121.33,0.0
+1116,2025-01-24,Poniente,Mochilas,Lonchera,En linea,5,187.04,0.0
+1076,2025-07-24,Poniente,Mochilas,Lonchera,Tienda,4,$188.37,0.05
+1250,16/09/2025,Poniente,Escritura,Cuaderno,Telefono,11,38.18,0.1
+1063,2025-03-31,Centro,Arte,Block de dibujo,tienda ,10,64.22,0.0
+1046,2025-02-04,Poniente,Mochilas,Lonchera,En linea,4,181.73,0.0
+1210,2025-02-20,Poniente,Arte,Block de dibujo,En linea,3,69.6,0.0
+1077,2025-03-06,Poniente,Escritura,Lapiz,Tienda,11,,0.0
+1072,01/06/2025,Norte,Arte,Block de dibujo,Telefono,4,64.28,0.15
+1084,2025-11-30,Sur,Mochilas,Lonchera,En linea,2,$178.74,0.0
+1315,2025-06-01,Centro,Mochilas,Lonchera,Telefono,1,184.03,0.0
+1198,2025-08-24,Poniente,Mochilas,Mochila escolar,En linea,12,429.38,0.15
+1227,2025-07-26,Centro,Mochilas,Lonchera,Telefono,6,$188.48,0.0
+1093,19/01/2025,Centro,Tecnologia,Calculadora,Telefono,10,393.19,0.2
+1088,2025-04-01,Norte,Arte,Block de dibujo,Telefono,5,70.07,0.1
+1196,2025-12-30,Norte,Escritura,Cuaderno,Telefono,13,37.27,0.15
+1322,2025-07-08,Sur,Tecnologia,Calculadora,Tienda,2,388.06,0.05
+1334,2025-10-08,Centro,Arte,Acuarelas,En linea,10,$117.66,0.0
+1185,2025-08-11, PONIENTE,Arte,Acuarelas,Telefono,6,126.02,0.0
+1075,2025-02-07,Centro,Mochilas,Mochila escolar,En linea,9,428.53,0.0
+1193,04/06/2025,Centro,Escritura,Pluma,Telefono,7,14.89,0.15
+1165,2025-02-06,Centro,Arte,Block de dibujo,Tienda,8,64.21,0.0
+1016,2025-04-18,Poniente,Escritura,Cuaderno,En linea,-3,39.97,0.05
+1066,2025-08-10,Norte,Arte,Block de dibujo,En linea,15,66.81,0.0
+1132,2025-01-04,Poniente,Escritura,Lapiz,Telefono,,7.78,0.1
+1007,2025-08-09,Norte,Escritura,Lapiz,Telefono,,8.02,0.0
+1338,2025-10-29,Poniente,Tecnologia,Calculadora,En linea,3,$405.77,0.1
+1152,2025-04-24,Poniente,Arte,Block de dibujo,telefono,5,62.26,0.0
+1317,2025-02-13,Norte,Mochilas,Mochila escolar,Tienda,2,427.56,0.05
+1335,2025-05-18,Norte,Escritura,Lapiz,En linea,17,8.62,0.0
+1172,2025-10-01,Sur,Mochilas,Lonchera,En linea,4,$179.06,0.2
+1158,2025-02-24,Sur,Escritura,Cuaderno,En linea,20,38.75,0.2
+1109,21/07/2025,Norte,Arte,Acuarelas,Telefono,2,121.15,0.0
+1268,2025-01-03,Sur,Escritura,Pluma,En linea,10,$15.36,0.05
+1060,2025-12-04,Centro,Tecnologia,Calculadora,telefono,1,407.3,0.0
+1114,2025-10-21,Poniente,Escritura,Cuaderno,Telefono,-1,37.32,0.2
+1129,2025-01-17,Norte,Arte,Acuarelas,Telefono,12,116.14,0.2
+1110,2025-07-01,Poniente,Mochilas,Mochila escolar,En linea,6,,0.0
+1249,2025-11-01,Sur,Arte,Block de dibujo,Telefono,3,$68.13,0.1
+1229,2025-01-27,norte ,Arte,Block de dibujo,Tienda,4,62.66,0.0
+1017,2025-09-02,poniente ,Mochilas,Mochila escolar,Tienda,4,455.2,0.1
+1145,27/07/2025,Norte,Arte,Block de dibujo,Telefono,9,64.9,0.2
+1024,2025-12-08,Centro,Escritura,Cuaderno,Tienda,7,39.45,0.0
+1101,2025-05-30,Norte,Escritura,Pluma,Tienda,18,14.44,0.05
+1314,14/03/2025,Norte,Tecnologia,Calculadora,Telefono,1,407.31,0.0
+1258,2025-07-08,Norte,Tecnologia,USB 64GB,Tienda,3,210.9,0.15
+1288,2025-05-18,Poniente,Arte,Block de dibujo,Telefono,7,$69.16,0.2
+1137,2025-09-10,poniente ,Tecnologia,Calculadora,En linea,6,400.87,0.0
+1155,2025-02-11, CENTRO,Escritura,Pluma,En linea,36,15.12,0.15
+1224,2025-05-31, NORTE,Arte,Block de dibujo,Tienda,2,70.0,0.05
+1248,2025-01-07,Sur,Escritura,Lapiz,Tienda,16,8.38,0.0
+1238,23/07/2025,Poniente,Escritura,Cuaderno,Tienda,24,37.4,0.1
+1254,2025-10-15,Norte,Tecnologia,USB 64GB,Tienda,3,$234.69,0.1
+1311,2025-05-09,Sur,Tecnologia,USB 64GB,En linea,1,219.63,0.0
+1316,2025-10-01,Norte,Tecnologia,USB 64GB,Tienda,1,216.14,0.0
+1192,2025-07-12,Sur,Arte,Block de dibujo,EN LINEA,9,67.08,0.15
+1019,2025-08-13,Centro,Arte,Block de dibujo,Tienda,13,66.44,1.5
+1280,2025-07-20,Centro,Tecnologia,USB 64GB,Tienda,1,222.26,0.0
+1079,05/06/2025,Poniente,Tecnologia,Calculadora,Telefono,1,402.51,0.05
+1271,2025-01-06,poniente ,Tecnologia,USB 64GB,En linea,6,225.91,0.1
+1018,2025-05-13,poniente ,Arte,Acuarelas,En linea,6,122.64,0.0
+1289,2025-09-02,Centro,Escritura,Pluma,En linea,31,15.98,0.05
+1104,2025-03-06, CENTRO,Arte,Block de dibujo,En linea,8,65.55,0.0
+1277,2025-05-09,Sur,Escritura,Lapiz,Telefono,9,8.25,0.0
+1118,2025-08-17,Centro,Mochilas,Lonchera,En linea,10,177.77,0.1
+1031,2025-06-23,Centro,Tecnologia,Calculadora,Tienda,,396.14,0.15
+1036,2025-11-02,Poniente,Arte,Block de dibujo,Tienda,11,$68.53,0.2
+1153,2025-10-17,Centro,Mochilas,Lonchera,Tienda,,178.27,0.2
+1177,2025-09-24, CENTRO,Arte,Block de dibujo,Tienda,12,68.06,0.0
+1047,2025-05-23,Poniente,Arte,Acuarelas,Telefono,4,127.06,0.0
+1283,2025-02-20,Centro,Arte,Acuarelas,Tienda,4,115.2,0.15
+1168,2025-11-29,Norte,Arte,Acuarelas,Tienda,8,116.04,0.0
+1284,2025-03-15,Norte,Mochilas,Mochila escolar,Telefono,2,479.75,0.15
+1059,2025-09-15,Norte,Arte,Acuarelas,Telefono,8,123.37,0.0
+1111,2025-02-03,Poniente,Tecnologia,USB 64GB,En linea,7,221.86,0.0
+1280,2025-07-20,Centro,Tecnologia,USB 64GB,Tienda,1,222.26,0.0
+1006,2025-07-04, CENTRO,Tecnologia,Calculadora,Tienda,6,414.76,0.0
+1339,2025-03-26,Norte,Tecnologia,USB 64GB,Tienda,3,234.25,0.0
+1240,2025-07-05,Norte,Tecnologia,Calculadora,en linea,5,386.17,0.1
+1010,2025-06-30, NORTE,Mochilas,Mochila escolar,Tienda,1,464.37,0.0
+1197,2025-07-07,Norte,Arte,Acuarelas,En linea,4,129.01,0.05
+1103,2025-02-10,Poniente,Arte,Acuarelas,Tienda,3,128.69,0.0
+1081,2025-01-18,Centro,Escritura,Pluma,En linea,31,14.37,0.0
+1176,2025-09-04,Sur,Escritura,Lapiz,EN LINEA,19,7.64,0.2
+1203,2025-12-23,Centro,Mochilas,Mochila escolar,Tienda,1,$443.59,0.1
+1237,2025-09-02,Poniente,Arte,Acuarelas,En linea,8,,0.2
+1182,2025-11-10,Norte,Arte,Block de dibujo,tienda ,11,68.17,0.1
+1312,2025-03-11,Norte,Arte,Acuarelas,En linea,5,$117.83,0.05
+1194,2025-03-17,Centro,Mochilas,Lonchera,En linea,7,$192.29,0.1
+1092,2025-07-29,Poniente,Arte,Acuarelas,En linea,-3,123.7,0.05
+1069,2025-07-05,Norte,Arte,Block de dibujo,Telefono,8,65.68,0.2
+1239,2025-05-09,Sur,Tecnologia,Calculadora,Tienda,1,$411.09,0.0
+1096,2025-07-03,Centro,Escritura,Cuaderno,En linea,25,36.21,0.15
+1143,2025-02-07,Sur,Arte,Block de dibujo,Telefono,2,$62.08,0.0
+1315,2025-06-01,Centro,Mochilas,Lonchera,Telefono,1,184.03,0.0
+1097,2025-05-08,,Tecnologia,USB 64GB,En linea,3,226.21,0.0
+1195,2025-04-30,Sur,Tecnologia,USB 64GB,en linea,2,211.12,0.1
+1068,02/06/2025,Poniente,Arte,Acuarelas,Tienda,3,125.45,0.0
+1023,2025-05-15,Poniente,Tecnologia,USB 64GB,Tienda,,217.88,0.0
+1037,2025-06-08,Norte,Mochilas,Mochila escolar,En linea,4,$449.00,0.0
+1144,2025-05-03,Poniente,Tecnologia,Calculadora,Tienda,1,$404.22,0.05
+1122,2025-04-02,Poniente,Mochilas,Mochila escolar,Tienda,5,434.04,0.1
+1067,2025-09-18,Sur,Arte,Block de dibujo,Telefono,9,68.18,0.05
+1183,2025-12-27, SUR,Escritura,Cuaderno,Telefono,10,38.98,0.05
+1286,2025-11-02,Norte,Tecnologia,USB 64GB,Telefono,2,209.9,0.15
+1167,2025-08-01,Poniente,Tecnologia,Calculadora,Tienda,5,422.67,0.05
+1125,2025-04-29,Sur,Escritura,Cuaderno,Tienda,13,36.36,0.0
+1146,2025-12-06,Poniente,Tecnologia,USB 64GB,En linea,5,211.89,0.0
+1265,2025-07-12,Norte,Tecnologia,USB 64GB,Telefono,4,$235.65,0.0
+1086,2025-12-07,Centro,Escritura,Pluma,Tienda,9,15.46,0.0
+1302,2025-01-13,Poniente,Tecnologia,USB 64GB,Tienda,7,234.23,0.0
+1175,2025-12-26,Norte,Mochilas,Lonchera,Telefono,2,189.06,0.15
+1303,2025-08-03,Centro,Mochilas,Mochila escolar,En linea,14,,0.2
+1282,2025-06-17,poniente ,Tecnologia,Calculadora,En linea,6,408.99,0.0
+1272,2025-10-13,Centro,Escritura,Lapiz,tienda ,17,8.58,0.0
+1173,2025-08-18,Norte,Arte,Block de dibujo,Tienda,11,67.51,0.15
+1255,06/10/2025,Norte,Mochilas,Mochila escolar,Tienda,2,472.2,0.0
+1180,21/08/2025,Norte,Mochilas,Lonchera,Tienda,6,174.16,0.0
+1333,2025-06-20,Sur,Escritura,Cuaderno,Tienda,9,39.93,0.0
+1129,2025-01-17,Norte,Arte,Acuarelas,Telefono,12,116.14,0.2
+1038,17/10/2025,Poniente,Arte,Block de dibujo,Telefono,8,64.52,0.05
+1011,2025-05-06,Poniente,Escritura,Lapiz,En linea,24,8.33,0.2
+1233,2025-12-05,Poniente,Arte,Acuarelas,Tienda,3,$124.24,0.0
+1299,2025-04-03,Poniente,Tecnologia,USB 64GB,Tienda,1,220.25,0.0
+1112,2025-09-26,Norte,Tecnologia,Calculadora,Telefono,4,,0.05
+1179,2025-03-05,Norte,Escritura,Lapiz,Tienda,18,8.43,0.0
+1232,2025-12-07,Poniente,Mochilas,Mochila escolar,Tienda,,476.89,0.15
+1222,29/01/2025,Poniente,Mochilas,Mochila escolar,En linea,5,455.57,0.0
+1117,2025-11-06,Norte,Arte,Acuarelas,Telefono,10,121.64,0.05
+1116,2025-01-24,Poniente,Mochilas,Lonchera,En linea,5,187.04,0.0
+1212,2025-09-14,Poniente,Tecnologia,Calculadora,En linea,5,406.51,0.05
+1300,2025-09-16,Sur,Mochilas,Mochila escolar,en linea,5,443.41,0.0
+1324,2025-03-03,Sur,Tecnologia,Calculadora,tienda ,4,398.99,0.1
+1164,2025-05-22,Sur,Escritura,Lapiz,Tienda,11,8.53,0.15
+1292,2025-10-06,poniente ,Escritura,Cuaderno,Telefono,10,38.05,0.0
+1244,2025-08-04,Sur,Escritura,Cuaderno,Tienda,15,39.34,0.0
+1154,2025-12-03,Sur,Arte,Acuarelas,En linea,6,128.02,0.05
+1248,2025-01-07,Sur,Escritura,Lapiz,Tienda,16,8.38,0.0
+1002,2025-10-05,Norte,Escritura,Lapiz,En linea,18,7.76,0.0
+1115,2025-11-14,Centro,Mochilas,Lonchera,Tienda,7,186.79,0.0
+1199,2025-02-08,Centro,Arte,Block de dibujo,En linea,12,64.51,0.1
+1295,2025-01-23,Poniente,Arte,Acuarelas,En linea,17,,0.2
+1245,09/12/2025,Sur,Mochilas,Lonchera,En linea,2,172.42,0.0
+1120,2025-06-15,Poniente,Arte,Acuarelas,Tienda,3,126.08,0.0
+1337,2025-06-12,Sur,Mochilas,Mochila escolar,Tienda,4,454.47,0.2
+1253,2025-12-15,Poniente,Tecnologia,USB 64GB,Tienda,2,222.49,0.15
+1309,2025-03-15,,Arte,Acuarelas,En linea,7,114.44,0.0
+1127,2025-06-04,Sur,Mochilas,Lonchera,En linea,4,188.6,0.0
+1074,2025-02-13,Poniente,Tecnologia,Calculadora,Telefono,3,$410.95,0.1
+1290,2025-03-09,Norte,Mochilas,Mochila escolar,En linea,5,475.64,0.0
+1029,2025-10-07,Poniente,Tecnologia,USB 64GB,Telefono,4,220.8,0.1
+1083,2025-02-10,Norte,Tecnologia,Calculadora,Tienda,4,402.43,0.0
+1297,2025-04-24, CENTRO,Escritura,Lapiz,En linea,18,8.61,0.1
+1107,2025-12-17,Norte,Escritura,Cuaderno,Telefono,10,36.69,0.0
+1211,2025-11-15,Poniente,Arte,Block de dibujo,Tienda,9,69.95,0.2
+1218,2025-06-15,Norte,Escritura,Lapiz,Tienda,10,8.44,0.0
+1133,2025-10-30,,Mochilas,Lonchera,En linea,4,176.04,0.0
+1184,2025-10-25,poniente ,Arte,Acuarelas,En linea,7,123.96,0.0
+1262,2025-02-11,Poniente,Escritura,Cuaderno,Tienda,-2,36.32,0.2
+1044,01/02/2025,Norte,Arte,Block de dibujo,Telefono,8,67.92,0.0
+1329,2025-04-04,,Mochilas,Mochila escolar,Tienda,7,481.94,0.0
+1065,2025-08-01,Sur,Mochilas,Lonchera,En linea,5,180.33,0.0
+1267,2025-02-05,Poniente,Escritura,Pluma,Telefono,16,16.01,0.0
+1085,2025-11-12,Centro,Tecnologia,Calculadora,En linea,1,387.19,0.0
+1186,2025-04-27, NORTE,Tecnologia,USB 64GB,En linea,1,218.96,0.0
+1070,2025-01-21,Centro,Mochilas,Lonchera,En linea,9,186.8,0.0
+1159,2025-07-05,Sur,Arte,Block de dibujo,En linea,8,69.77,0.2
+1012,15/10/2025,Norte,Mochilas,Lonchera,Tienda,3,192.12,0.0
+1035,2025-01-03,Sur,Mochilas,Lonchera,Telefono,2,,0.0
+1028,2025-01-03,Sur,Arte,Acuarelas,Tienda,7,126.55,0.2
+1170,05/10/2025,Centro,Escritura,Pluma,En linea,21,15.21,0.05
+1142,2025-04-22,Sur,Escritura,Lapiz,Telefono,9,7.82,0.0
+1150,2025-07-06,Norte,Arte,Acuarelas,Tienda,6,129.2,0.15
+1228,2025-06-28,Centro,Mochilas,Lonchera,EN LINEA,2,183.48,0.05
+1221,2025-05-14,Sur,Mochilas,Lonchera,En linea,1,178.87,0.0
+1131,2025-10-03,Sur,Mochilas,Mochila escolar,Tienda,2,$460.50,0.0
+1332,2025-11-13,Norte,Tecnologia,Calculadora,telefono,3,390.92,0.1
+1051,2025-10-24,Centro,Tecnologia,Calculadora,tienda ,3,416.92,0.0
+1294,2025-02-01,Norte,Tecnologia,USB 64GB,Telefono,4,215.83,0.15
+1095,2025-05-06,sur ,Mochilas,Lonchera,En linea,8,179.87,0.2
+1274,2025-11-25,Norte,Arte,Acuarelas,Tienda,6,128.4,0.0
+1178,2025-12-29,Poniente,Tecnologia,Calculadora,Telefono,1,404.35,0.0
+1204,2025-12-03,Centro,Tecnologia,USB 64GB,Tienda,3,213.44,0.15
+1123,18/10/2025,Poniente,Tecnologia,Calculadora,Tienda,4,406.86,0.2
+1041,2025-01-03,Norte,Tecnologia,Calculadora,telefono,4,419.72,0.05
+1089,2025-07-08,Norte,Mochilas,Lonchera,telefono,1,171.7,0.0
+1285,2025-09-25,Centro,Arte,Acuarelas,En linea,19,128.7,0.0
+1206,2025-02-21,Sur,Tecnologia,Calculadora,telefono,2,405.69,0.2
+1136,2025-01-19, SUR,Escritura,Lapiz,En linea,21,8.49,0.0
+1026,2025-06-08,poniente ,Escritura,Lapiz,Tienda,10,7.91,0.0
+1064,2025-09-22,Sur,Mochilas,Lonchera,Telefono,7,190.76,0.0
+1141,2025-05-08,Norte,Tecnologia,Calculadora,Telefono,0,399.69,0.0
+1246,2025-03-10,Norte,Escritura,Pluma,Tienda,-4,15.01,0.1
+1298,2025-10-29,Poniente,Escritura,Cuaderno,Telefono,7,38.59,0.0
+1004,2025-05-01,Sur,Escritura,Lapiz,Telefono,8,8.47,0.05
+1000,2025-02-02,Norte,Arte,Block de dibujo,En linea,12,67.64,0.2
+1320,2025-11-13,Norte,Tecnologia,USB 64GB,Tienda,3,$235.63,0.0
+1321,2025-04-20,Centro,Arte,Block de dibujo,En linea,13,$66.55,0.2
+1325,2025-12-04,Norte,Tecnologia,USB 64GB,Telefono,1,211.46,0.0
+1100,2025-01-04,Poniente,Mochilas,Mochila escolar,Tienda,9,456.49,0.1
+1226,2025-06-17,Norte,Mochilas,Lonchera,Tienda,,184.38,0.15
+1307,2025-07-12,Norte,Tecnologia,USB 64GB,En linea,4,231.03,0.1
+1213,2025-09-23,Poniente,Mochilas,Lonchera,En linea,10,176.04,0.15
+1171,2025-10-06,,Tecnologia,USB 64GB,Telefono,6,215.44,0.0
+1098,2025-05-13,Centro,Mochilas,Lonchera,tienda ,3,187.02,0.0
+1215,2025-10-20,Sur,Arte,Acuarelas,Tienda,0,127.81,0.0
+1061,2025-06-02,Poniente,Arte,Block de dibujo,Telefono,3,68.84,0.05
+1047,2025-05-23,Poniente,Arte,Acuarelas,Telefono,4,127.06,0.0
+1032,2025-07-30,Centro,Escritura,Lapiz,En linea,15,7.66,0.0
+1200,2025-04-16,Centro,Arte,Acuarelas,Tienda,15,,0.2
+1318,2025-04-23,Sur,Mochilas,Mochila escolar,Tienda,2,428.92,0.0
+1027,2025-04-25,Norte,Arte,Block de dibujo,Telefono,-4,61.96,0.2
+1281,2025-08-13,Sur,Tecnologia,Calculadora,Tienda,2,$411.41,0.05
+1230,2025-11-30,Norte,Mochilas,Mochila escolar,Telefono,1,446.68,0.0
+1260,30/10/2025,Norte,Mochilas,Mochila escolar,En linea,4,454.54,0.05
+1162,2025-09-20,Centro,Tecnologia,USB 64GB,En linea,12,,0.2
+1305,2025-04-25, SUR,Escritura,Pluma,Tienda,19,15.3,0.1
+1138,13/07/2025,Poniente,Mochilas,Mochila escolar,Telefono,2,450.76,0.0
+1062,2025-04-30,Poniente,Escritura,Pluma,Tienda,,15.17,0.05
+1135,2025-05-06,centro ,Mochilas,Mochila escolar,En linea,5,442.99,0.0
+1128,2025-08-17,Poniente,Escritura,Lapiz,Telefono,13,7.69,0.0
+1008,2025-10-27,Norte,Escritura,Pluma,Telefono,7,$15.54,0.0
+1064,2025-09-22,Sur,Mochilas,Lonchera,Telefono,7,190.76,0.0
+1014,2025-02-21,Sur,Tecnologia,Calculadora,En linea,1,401.62,0.0
+1156,01/02/2025,Centro,Escritura,Cuaderno,Telefono,9,40.92,0.0
+1040,2025-07-10,Centro,Arte,Block de dibujo,Telefono,9,$68.52,0.2
+1328,2025-09-29,Norte,Tecnologia,Calculadora,Telefono,2,396.66,0.05
+1291,2025-10-30,Sur,Arte,Acuarelas,Telefono,9,124.37,0.15
+1216,2025-02-18,Norte,Escritura,Lapiz,En linea,15,8.06,0.0
+1279,2025-02-20,Norte,Tecnologia,USB 64GB,Tienda,6,$213.95,0.2
+1310,17/11/2025,Poniente,Arte,Block de dibujo,Telefono,7,65.68,0.15
+1236,17/05/2025,Centro,Tecnologia,Calculadora,Telefono,2,409.42,0.0
+1207,2025-09-28,Centro,Escritura,Pluma,EN LINEA,25,15.64,0.0
+1212,2025-09-14,Poniente,Tecnologia,Calculadora,En linea,5,406.51,0.05
+1326,2025-02-26,Centro,Arte,Block de dibujo,EN LINEA,12,63.18,0.15
+1251,2025-09-15,Centro,Tecnologia,Calculadora,Telefono,4,426.18,0.0
+1121,2025-12-12,Norte,Escritura,Cuaderno,En linea,9,40.71,0.1
+1327,11/07/2025,Centro,Escritura,Cuaderno,Telefono,30,40.04,0.2
+1269,2025-11-07,Sur,Tecnologia,USB 64GB,En linea,5,229.6,0.1
+1201,2025-09-01,Norte,Arte,Acuarelas,telefono,10,129.38,0.05
+1161,2025-08-03,sur ,Mochilas,Lonchera,Tienda,6,181.22,0.05
+1043,2025-09-24,Poniente,Mochilas,Lonchera,Telefono,3,177.33,0.15
+1217,2025-04-09,centro ,Mochilas,Mochila escolar,Telefono,2,449.36,0.1
+1190,2025-12-21,Centro,Tecnologia,Calculadora,Tienda,3,426.95,0.2
+1259,2025-11-21, PONIENTE,Escritura,Lapiz,Telefono,12,8.17,0.0
+1105,2025-01-14, PONIENTE,Arte,Acuarelas,Tienda,10,122.08,0.15
+1053,2025-05-18,Norte,Arte,Block de dibujo,En linea,10,67.13,0.15
+1001,2025-11-21,Poniente,Escritura,Pluma,Tienda,22,15.73,0.1
+1049,2025-02-27,Sur,Escritura,Pluma,telefono,14,14.72,0.15
+1080,2025-12-09, CENTRO,Arte,Block de dibujo,Tienda,3,63.83,0.0
+1205,2025-06-14,Poniente,Arte,Block de dibujo,Tienda,4,63.26,0.0
+1034,2025-06-29,Centro,Escritura,Pluma,Tienda,,15.36,0.0
+1263,2025-11-07,Poniente,Tecnologia,Calculadora,Telefono,3,,0.0
+1091,2025-10-11,Sur,Escritura,Pluma,Tienda,12,$15.24,0.0
+1052,2025-01-02,Poniente,Escritura,Cuaderno,En linea,,36.96,0.1
+1264,2025-07-03,Sur,Escritura,Lapiz,En linea,20,8.42,0.1
+1241,2025-06-29,Centro,Mochilas,Mochila escolar,Telefono,4,485.99,0.0
+1013,2025-07-19,Poniente,Escritura,Lapiz,Tienda,17,8.35,0.15
+1088,2025-04-01,Norte,Arte,Block de dibujo,Telefono,5,70.07,0.1
+1273,2025-12-11,Norte,Escritura,Cuaderno,Tienda,8,37.99,0.15
+1166,2025-04-01,Centro,Mochilas,Mochila escolar,telefono,2,468.74,0.05
+1154,2025-12-03,Sur,Arte,Acuarelas,En linea,6,128.02,0.05
+1134,2025-06-01,norte ,Escritura,Cuaderno,En linea,17,36.77,0.0
+1306,16/07/2025,Centro,Arte,Block de dibujo,En linea,15,70.1,0.15
+1032,2025-07-30,Centro,Escritura,Lapiz,En linea,15,7.66,0.0
+1319,2025-03-12,Poniente,Escritura,Pluma,En linea,30,15.44,1.5
+1243,27/09/2025,Centro,Mochilas,Mochila escolar,En linea,13,442.32,0.2
+1054,2025-11-30,centro ,Mochilas,Mochila escolar,Telefono,4,443.77,0.0
+1050,2025-09-02,Poniente,Arte,Block de dibujo,Tienda,8,67.65,0.15
+1174,2025-03-24,Norte,Arte,Block de dibujo,telefono,6,62.93,0.2
+1189,2025-05-05,Sur,Arte,Acuarelas,en linea,7,125.61,0.1
+1307,2025-07-12,Norte,Tecnologia,USB 64GB,En linea,4,231.03,0.1
+1187,2025-11-04,Poniente,Mochilas,Mochila escolar,Telefono,4,$471.36,0.0
+1169,16/08/2025,Sur,Arte,Acuarelas,En linea,19,128.17,0.2
+1058,2025-11-14,Centro,Arte,Block de dibujo,Tienda,4,$64.57,0.0
+1048,2025-09-06,Centro,Arte,Block de dibujo,Tienda,5,62.96,0.0
+1235,2025-12-21,Norte,Mochilas,Lonchera,Tienda,5,177.33,0.2
+1252,2025-08-03,Norte,Tecnologia,Calculadora,En linea,2,382.06,0.0
+1021,2025-04-20,Poniente,Mochilas,Lonchera,Tienda,7,188.52,0.2
+1313,2025-08-16,Norte,Mochilas,Mochila escolar,Tienda,12,446.27,0.15
+1160,14/08/2025,Sur,Mochilas,Mochila escolar,Tienda,5,452.93,0.1
+1276,14/09/2025,Poniente,Escritura,Cuaderno,En linea,20,37.22,0.0
+1191,18/02/2025,Centro,Escritura,Cuaderno,En linea,12,40.99,0.0
+1293,2025-04-23,Sur,Tecnologia,Calculadora,Tienda,4,422.53,0.05
+1257,2025-09-26,Sur,Mochilas,Mochila escolar,Tienda,3,449.12,0.2
+1308,2025-04-12,Norte,Escritura,Lapiz,En linea,14,7.79,0.15
+1149,2025-08-01,Sur,Mochilas,Lonchera,Telefono,2,174.27,0.0
+1130,2025-05-21, SUR,Arte,Acuarelas,En linea,7,114.77,0.0
+1151,2025-03-16,Poniente,Tecnologia,Calculadora,En linea,3,382.1,0.2
+1099,2025-06-22,Poniente,Arte,Block de dibujo,En linea,4,$63.46,0.0
+1087,26/03/2025,Poniente,Tecnologia,USB 64GB,En linea,4,233.41,0.0
+1330,29/09/2025,Sur,Escritura,Pluma,Tienda,7,14.72,0.0
+1214,2025-09-02,Norte,Tecnologia,USB 64GB,Tienda,6,222.59,0.0
+1121,2025-12-12,Norte,Escritura,Cuaderno,En linea,9,40.71,0.1
+1086,2025-12-07,Centro,Escritura,Pluma,Tienda,9,15.46,0.0
+1020,2025-06-17,Norte,Arte,Block de dibujo,EN LINEA,4,64.21,0.2
+1188,2025-07-19,Poniente,Tecnologia,Calculadora,Telefono,1,392.0,1.5
+1071,2025-12-14,Sur,Tecnologia,Calculadora,En linea,2,400.87,0.0
+1106,2025-05-24,,Tecnologia,USB 64GB,En linea,4,212.59,0.0
+1270,08/02/2025,Sur,Mochilas,Lonchera,Telefono,2,186.89,0.2
+1339,2025-03-26,Norte,Tecnologia,USB 64GB,Tienda,3,234.25,0.0
+1102,2025-05-27,Centro,Tecnologia,USB 64GB,Tienda,5,213.58,0.0
